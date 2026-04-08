@@ -1,0 +1,33 @@
+# uv
+.venv/
+.uv/
+uv.lock          # commit this if you want reproducible installs across machines
+
+# Auto-created data — never commit user documents or the vector store
+uploads/
+docs_store/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.Python
+
+# Environment
+.env
+
+# Type checking
+.mypy_cache/
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
